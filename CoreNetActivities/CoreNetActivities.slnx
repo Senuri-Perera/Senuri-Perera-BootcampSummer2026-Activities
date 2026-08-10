@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Activity1/Activity1.csproj" />
+  <Project Path="CoreNetActivities.Tests/CoreNetActivities.Tests.csproj" Id="a0a6e830-8fef-4507-a608-8da3e1d94ec6" />
+</Solution>

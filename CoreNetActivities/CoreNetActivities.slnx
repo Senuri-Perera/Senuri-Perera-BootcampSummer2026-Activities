@@ -1,4 +1,9 @@
 <Solution>
   <Project Path="Activity1/Activity1.csproj" />
+  <Project Path="Activity2/Activity2.csproj" Id="936af131-1259-4c14-8de4-c6a46c58ac0d" />
+  <Project Path="Activity3/Activity3.csproj" Id="3757496c-5976-4243-8cc3-6797295f5cd8" />
+  <Project Path="Activity4/Activity4.csproj" Id="ca23d967-9e99-4aca-80e1-a4398f48df02" />
+  <Project Path="Activity5/Activity5.csproj" Id="98f2159e-490b-4100-a939-c7e8b5034d3e" />
+  <Project Path="Activity6.Console/Activity6.Console.csproj" Id="9ce1cb47-21c7-4030-9b08-45e4e65c855e" />
   <Project Path="CoreNetActivities.Tests/CoreNetActivities.Tests.csproj" Id="a0a6e830-8fef-4507-a608-8da3e1d94ec6" />
 </Solution>
